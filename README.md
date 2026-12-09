@@ -1,3 +1,19 @@
+<!-- repository-guide:start -->
+**rea-volar / REA**
+
+[English](https://github.com/remorser58/rea-volar/blob/main/README.md) · [日本語](https://github.com/remorser58/rea-volar/blob/main/README_ja.md) · [한국어](https://github.com/remorser58/rea-volar/blob/main/README_ko.md) · [简体中文](https://github.com/remorser58/rea-volar/blob/main/README_zh.md)
+
+REA connects agents and terminal users to local reverse-engineering workflows for binaries, applications and runtime observations, with evidence and analysis limits.
+
+**日本語:** REA は、エージェントとターミナルからバイナリ、アプリ、実行時の観測をローカルで分析し、根拠と限界を示すリバースエンジニアリングツールです。
+
+**한국어:** REA는 에이전트와 터미널에서 바이너리, 앱과 실행 중 관찰 자료를 로컬로 분석하고 근거와 한계를 제시하는 리버스 엔지니어링 도구입니다.
+
+**简体中文:** REA 为代理和终端用户提供本地逆向工程流程，用于分析二进制文件、应用及运行时观察，并展示证据与分析边界。
+
+This is [remorser58/rea-volar](https://github.com/remorser58/rea-volar), a public fork of [morluto/rea](https://github.com/morluto/rea). Upstream credits, release links and licensing remain in the original documentation below.
+<!-- repository-guide:end -->
+
 <div align="center">
 
 **English** · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
